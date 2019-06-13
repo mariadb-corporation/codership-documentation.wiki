@@ -1,0 +1,1 @@
+We are continuing to expand and improve the documentation and other parts of the Codership Library.  We do our best, but sometimes we make mistakes. So if you see anything that should be corrected, rather than change it yourself, please email us:  library@galeracluster.com. Thanks in advance for your help.
